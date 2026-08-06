@@ -1,13 +1,13 @@
-# readmin-icu-discharge-risk-bot
+# IDRIB-icu-discharge-risk-bot
 
-# READMIN — ICU Readmission Risk & Intervention System
+# IDRIB — ICU Readmission Risk & Intervention System
 
 ## ICU Discharge Risk & Intervention Bot
 
 **MS Health Informatics — Hofstra University**  
 MIMIC-IV Demo v2.2 · May 2026
 
-READMIN is an end-to-end ICU readmission risk prediction and intervention platform built using machine learning, clinical workflow automation, and a Streamlit-based conversational interface.
+IDRIB is an end-to-end ICU readmission risk prediction and intervention platform built using machine learning, clinical workflow automation, and a Streamlit-based conversational interface.
 
 The system predicts ICU readmission risk at the time of discharge and converts those predictions into structured patient follow-up workflows and clinician review tools.
 
@@ -17,7 +17,7 @@ The system predicts ICU readmission risk at the time of discharge and converts t
 
 Hospital readmissions remain one of the most expensive and preventable problems in healthcare. ICU patients are particularly vulnerable after discharge, with approximately 15–20% experiencing unplanned readmission within 30 days.
 
-READMIN addresses this problem by combining:
+IDRIB addresses this problem by combining:
 
 - Machine learning readmission prediction
 - Risk scoring (0–100)
@@ -55,7 +55,7 @@ Final selected model:
 
 # Dataset
 
-READMIN uses the **MIMIC-IV Demo Dataset**, a de-identified ICU clinical dataset maintained by MIT and Beth Israel Deaconess Medical Center.
+IDRIB uses the **MIMIC-IV Demo Dataset**, a de-identified ICU clinical dataset maintained by MIT and Beth Israel Deaconess Medical Center.
 
 ### Data Sources Used
 - admissions
@@ -81,7 +81,7 @@ The project uses de-identified demo data only and does not process live patient-
 
 # Bot Layer Overview
 
-The READMIN Bot Layer converts machine learning outputs into structured patient and clinician workflows.
+The IDRIB Bot Layer converts machine learning outputs into structured patient and clinician workflows.
 
 The interface is implemented in Streamlit and includes:
 
@@ -119,7 +119,7 @@ The conversation automatically branches based on patient responses.
 
 # Escalation Logic
 
-READMIN contains a structured escalation system.
+IDRIB contains a structured escalation system.
 
 ## 🔴 Red Escalation
 Triggered when:
@@ -186,7 +186,7 @@ logs/patient_chat_log.csv
 
 # Project Structure
 ```text
-  READMIN/
+  IDRIB/
 │
 ├── app/
 │   ├── models/
