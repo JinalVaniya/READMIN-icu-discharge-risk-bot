@@ -4,6 +4,8 @@
 
 ## ICU Discharge Risk & Intervention Bot
 
+### Live Demo - https://idrib-bot-demo.streamlit.app/
+
 **MS Health Informatics — Hofstra University**  
 MIMIC-IV Demo v2.2 · May 2026
 
