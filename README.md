@@ -1,4 +1,4 @@
-# IDRIB — ICU Readmission Risk & Intervention System
+# IDRIB (READMIN) — ICU Readmission Risk & Intervention System
 
 ### ICU Discharge Risk & Intervention Bot Demo - https://idrib-bot-demo.streamlit.app/
 
